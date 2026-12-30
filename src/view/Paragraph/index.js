@@ -151,7 +151,8 @@ function Paragraph({ paragraph, offsetY, alignJustify }) {
           }
           minOffsetY = Math.min(minOffsetY, offset);
         }
-        ties.push(renderTie(minOffsetY, i, toIndex));
+        // 抬高连音线，避免与颤音等顶部装饰符重叠
+        ties.push(renderTie(minOffsetY - P.minTieHeight, i, toIndex));
       }
     }
     return ties;
