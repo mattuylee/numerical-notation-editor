@@ -135,8 +135,7 @@ function calcParagraphContentHeight(paragraph) {
   }
   let tieHeight = 0;
   if (_hasTie(paragraph)) {
-    // FIXME: 应该计算连音线高度
-    // tieHeight = placement.maxTieHeight;
+    tieHeight = placement.maxTieHeight;
   }
   // 段落高度不是最高的音符的高度，而是上边偏移最大的音符的上部分偏移量+下边偏移最
   // 大的音符的下部分偏移量
@@ -169,8 +168,7 @@ function calcParagraphAboveOffset(paragraph) {
   }
   let tieHeight = 0;
   if (_hasTie(paragraph)) {
-    // FIXME: 应该计算连音线高度
-    // tieHeight = placement.maxTieHeight;
+    tieHeight = placement.maxTieHeight;
   }
   const notationOffset = notations
     .map((n) => calcNotationAboveOffset(n))
